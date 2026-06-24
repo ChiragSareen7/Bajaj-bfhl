@@ -1,0 +1,54 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-deep: #070b14;
+  --bg-mid: #0d1526;
+  --teal: #3ecfb0;
+  --teal-dim: rgba(62, 207, 176, 0.15);
+  --coral: #ff7a66;
+  --coral-dim: rgba(255, 122, 102, 0.15);
+  --gold: #e8c468;
+  --gold-dim: rgba(232, 196, 104, 0.12);
+  --text: #e8edf7;
+  --text-muted: #8b9ab8;
+  --border: rgba(255, 255, 255, 0.08);
+  --font-sans: 'Outfit', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-deep);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
